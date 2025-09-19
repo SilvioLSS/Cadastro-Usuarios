@@ -1,0 +1,91 @@
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 10%;
+}
+
+h1 {
+  color: rgb(59, 59, 59);
+  font-size: 32px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: rgb(195, 195, 255);
+  max-width: 80%;
+  width: 520px;
+  margin-bottom: 20px;
+
+  & button {
+    border-radius: 30px;
+    background-color: rgb(59, 59, 59);
+    height: 40px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  & button:hover {
+    color: rgb(59, 59, 59);
+    background-color: white;
+  }
+
+  & input {
+    border: 1px solid rgb(59, 59, 59);
+    border-radius: 30px;
+    height: 40px;
+    background-color: rgb(221, 221, 221);
+    color: black;
+    font-size: 16px;
+    padding: 10px;
+    outline: none;
+  }
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(195, 195, 255);
+  margin: 2%;
+  padding: 2%;
+  width: 520px;
+  max-width: 80%;
+  border-radius: 10px;
+
+  & p {
+    color: black;
+    font-weight: bold;
+    font-size: 90%;
+
+    & span {
+      font-weight: normal;
+    }
+  }
+
+  & button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 10%;
+    height: 10%;
+
+    & img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  & button:hover {
+    opacity: 0.8;
+  }
+
+}

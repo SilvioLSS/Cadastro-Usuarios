@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  background: #ffffff;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 1) 1%, rgba(212, 219, 255, 1) 50%, rgba(172, 161, 255, 1) 100%);
+}
